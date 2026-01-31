@@ -311,7 +311,7 @@ const ContactPage = () => {
                               value={formData.name}
                               onChange={handleChange}
                               required
-                              className="w-full px-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-blue-450 focus:border-transparent transition-all duration-300"
+                              className="w-full px-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-blue-450 focus:border-transparent transition-all duration-300 text-black placeholder:text-slate-400"
                               placeholder="Your full name"
                             />
                           </div>
@@ -326,7 +326,7 @@ const ContactPage = () => {
                               value={formData.email}
                               onChange={handleChange}
                               required
-                              className="w-full px-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-blue-450 focus:border-transparent transition-all duration-300"
+                              className="w-full px-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-blue-450 focus:border-transparent transition-all duration-300 text-black placeholder:text-slate-400"
                               placeholder="your@email.com"
                             />
                           </div>
@@ -342,7 +342,7 @@ const ContactPage = () => {
                               name="company"
                               value={formData.company}
                               onChange={handleChange}
-                              className="w-full px-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-blue-450 focus:border-transparent transition-all duration-300"
+                              className="w-full px-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-blue-450 focus:border-transparent transition-all duration-300 text-black placeholder:text-slate-400"
                               placeholder="Your company name"
                             />
                           </div>
@@ -356,7 +356,7 @@ const ContactPage = () => {
                               name="phone"
                               value={formData.phone}
                               onChange={handleChange}
-                              className="w-full px-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-blue-450 focus:border-transparent transition-all duration-300"
+                              className="w-full px-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-blue-450 focus:border-transparent transition-all duration-300 text-black placeholder:text-slate-400"
                               placeholder="+1 (555) 123-4567"
                             />
                           </div>
@@ -371,7 +371,7 @@ const ContactPage = () => {
                               name="service"
                               value={formData.service}
                               onChange={handleChange}
-                              className="w-full px-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-blue-450 focus:border-transparent transition-all duration-300"
+                              className="w-full px-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-blue-450 focus:border-transparent transition-all duration-300 text-black placeholder:text-slate-400"
                             >
                               <option value="">Select a service</option>
                               {services.map((service) => (
@@ -390,7 +390,7 @@ const ContactPage = () => {
                               name="timeline"
                               value={formData.timeline}
                               onChange={handleChange}
-                              className="w-full px-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-blue-450 focus:border-transparent transition-all duration-300"
+                              className="w-full px-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-blue-450 focus:border-transparent transition-all duration-300 text-black placeholder:text-slate-400"
                             >
                               <option value="">Select timeline</option>
                               <option value="ASAP">ASAP</option>
@@ -409,7 +409,7 @@ const ContactPage = () => {
                             name="budget"
                             value={formData.budget}
                             onChange={handleChange}
-                            className="w-full px-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-blue-450 focus:border-transparent transition-all duration-300"
+                            className="w-full px-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-blue-450 focus:border-transparent transition-all duration-300 text-black placeholder:text-slate-400"
                           >
                             <option value="">Select budget range</option>
                             <option value="Under $5K">Under $5K</option>
@@ -430,7 +430,7 @@ const ContactPage = () => {
                             onChange={handleChange}
                             required
                             rows={6}
-                            className="w-full px-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-blue-450 focus:border-transparent transition-all duration-300"
+                            className="w-full px-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-blue-450 focus:border-transparent transition-all duration-300 text-black placeholder:text-slate-400"
                             placeholder="Tell us about your project, goals, and challenges..."
                           />
                         </div>
